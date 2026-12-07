@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-07",
   "sources": {
     "scholar": {
       "fetchedAt": null,
@@ -8,7 +8,7 @@
       "matched": 0
     },
     "openalex": {
-      "fetchedAt": "2026-12-04",
+      "fetchedAt": "2026-12-07",
       "ok": true,
       "matched": 13
     }
@@ -100,11 +100,11 @@
     "spanio2025torchfx": {
       "title": "TorchFX: A modern approach to Audio DSP with PyTorch and GPU acceleration",
       "year": "2025",
-      "citations": 2,
+      "citations": 3,
       "source": "openalex",
       "doi": "10.48550/arxiv.2504.08624",
       "countsByYear": {
-        "2026": 1,
+        "2026": 2,
         "2025": 1
       }
     },
