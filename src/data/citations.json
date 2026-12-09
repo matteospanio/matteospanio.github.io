@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-09",
   "sources": {
     "scholar": {
       "fetchedAt": null,
@@ -8,7 +8,7 @@
       "matched": 0
     },
     "openalex": {
-      "fetchedAt": "2026-12-07",
+      "fetchedAt": "2026-12-09",
       "ok": true,
       "matched": 13
     }
@@ -127,7 +127,7 @@
       "year": "2026",
       "citations": 1,
       "source": "openalex",
-      "doi": "10.48550/arxiv.2607.03296",
+      "doi": "10.1109/cbmi70236.2026.11808335",
       "countsByYear": {
         "2026": 1
       }
