@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-14",
   "sources": {
     "scholar": {
       "fetchedAt": null,
@@ -8,7 +8,7 @@
       "matched": 0
     },
     "openalex": {
-      "fetchedAt": "2026-12-11",
+      "fetchedAt": "2026-12-14",
       "ok": true,
       "matched": 13
     }
@@ -25,7 +25,8 @@
       "source": "scholar",
       "doi": "10.1007/978-3-031-51026-7_26",
       "countsByYear": {
-        "2024": 2
+        "2024": 2,
+        "2023": 1
       }
     },
     "Cinar2024": {
