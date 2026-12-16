@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-16",
   "sources": {
     "scholar": {
       "fetchedAt": null,
@@ -8,7 +8,7 @@
       "matched": 0
     },
     "openalex": {
-      "fetchedAt": "2026-12-14",
+      "fetchedAt": "2026-12-16",
       "ok": true,
       "matched": 13
     }
@@ -26,7 +26,7 @@
       "doi": "10.1007/978-3-031-51026-7_26",
       "countsByYear": {
         "2024": 2,
-        "2023": 1
+        "2023": 2
       }
     },
     "Cinar2024": {
@@ -74,11 +74,11 @@
     "ieeeaccess2024": {
       "title": "From Tape to Code: An International AI-Based Standard for Audio Cultural Heritage Preservation - Don’t Play That Song for me (If it’s Not Preserved With ARP!)",
       "year": "2024",
-      "citations": 11,
+      "citations": 12,
       "source": "openalex",
       "doi": "10.1109/access.2024.3474529",
       "countsByYear": {
-        "2026": 4,
+        "2026": 5,
         "2025": 7
       }
     },
