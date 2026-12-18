@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-18",
   "sources": {
     "scholar": {
       "fetchedAt": null,
@@ -8,7 +8,7 @@
       "matched": 0
     },
     "openalex": {
-      "fetchedAt": "2026-12-16",
+      "fetchedAt": "2026-12-18",
       "ok": true,
       "matched": 13
     }
@@ -26,7 +26,7 @@
       "doi": "10.1007/978-3-031-51026-7_26",
       "countsByYear": {
         "2024": 2,
-        "2023": 2
+        "2023": 3
       }
     },
     "Cinar2024": {
@@ -138,7 +138,7 @@
       "year": "2026",
       "citations": 0,
       "source": "openalex",
-      "doi": "10.48550/arxiv.2610.24622"
+      "doi": "10.1109/is269860.2026.11834582"
     },
     "spanio2026lilypond": {
       "title": "Can LLMs understand LilyPond? A benchmark for symbolic music generation and understanding",
@@ -162,7 +162,7 @@
       "year": "2026",
       "citations": 1,
       "source": "openalex",
-      "doi": "10.48550/arxiv.2607.08526",
+      "doi": "10.1109/is269860.2026.11834502",
       "countsByYear": {
         "2026": 1
       }
